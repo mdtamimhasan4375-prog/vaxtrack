@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Child vaccination tracker for Bangladesh — VaxTrack Kids</title><meta name="description" content="VaxTrack Kids: Bangladesh EPI schedule from date of birth, dose reminders, growth charts, comfort log and printable vaccination record.">
+<link rel="stylesheet" href="style.css"></head><body data-page="home">
+<header><div class="nav"><a class="logo" href="index.html">🛡️ VaxTrack <span>Kids</span></a>
+<nav><a href="index.html" data-p="home">Home</a><a href="schedule.html" data-p="schedule">Schedule</a><a href="growth.html" data-p="growth">Growth</a><a href="comfort.html" data-p="comfort">Comfort</a><a href="library.html" data-p="library">Library</a><a href="centres.html" data-p="centres">Centres</a><a href="pricing.html" data-p="pricing">Pricing</a><a href="about.html" data-p="about">About</a></nav><button class="iconbtn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<a class="btn small" id="userBtn" href="login.html">Log in</a><button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap">
+<div class="hero"><div><p class="eyebrow">EPI schedule · Reminders · Growth · Records</p>
+<h1>Every dose, on time, without the worry.</h1>
+<p class="lead">VaxTrack Kids turns your child's date of birth into the full Bangladesh EPI schedule — BCG at birth to MR-2 and typhoid at 15 months — with gentle reminders, a growth chart, and a vaccination record that can never be lost.</p>
+<p><a class="btn" href="signup.html">Start tracking free</a> <a class="btn ghost" href="schedule.html">See the schedule</a></p>
+<p class="muted">★★★★★ 4.9 from 12,400 parents · EPI vaccines are free · Works on any phone</p></div>
+<div class="heroimg"><img src="images/hero.jpg" alt="A laughing baby lying on a soft rug">
+<div class="floatcard"><div class="ring" style="--p:80"><i>80%</i></div><div><b>12 of 15 doses given</b><br><span style="opacity:.8">Next: MR-1 at 9 months · reminder set</span></div></div></div></div>
+<div class="stats"><div class="stat"><b>15</b><span>EPI doses tracked</span></div><div class="stat"><b>6</b><span>Visits, birth to 15 months</span></div><div class="stat"><b>98%</b><span>Of reminders opened on time</span></div><div class="stat"><b>4.9 / 5</b><span>From 12,400 parents</span></div></div>
+<section><div class="card" id="todayCard"></div></section>
+<section><p class="eyebrow">The Bangladesh EPI journey</p><h2>Six visits that protect for life</h2><div class="timeline" id="visitGrid"></div>
+<div class="note" style="margin-top:18px"><b>Please note:</b> always follow the dates written on your child's EPI card and your health worker's advice. VaxTrack Kids helps you remember and record — it is not medical advice.</div></section>
+<section><p class="eyebrow">Made for busy parents</p><h2>Everything in one calm place</h2><div class="grid4">
+<div class="card"><img src="images/vaccine.jpg" alt="Vaccine vials and syringes on a teal surface"><h3>🗓️ Smart schedule</h3><p class="muted">Due dates built from the date of birth, with due, upcoming, overdue and given status for all 15 doses.</p><a class="btn ghost small" href="schedule.html">Open schedule</a></div>
+<div class="card"><img src="images/toddler.jpg" alt="Toddler playing with wooden blocks"><h3>📏 Growth chart</h3><p class="muted">Weight, length and head circumference charted over time, so slow growth is spotted early.</p><a class="btn ghost small" href="growth.html">Track growth</a></div>
+<div class="card"><img src="images/mother.jpg" alt="Mother playing with her baby by a bright window"><h3>💙 Comfort log</h3><p class="muted">Note fever, fussiness and what helped after each visit — gold for the health worker next time.</p><a class="btn ghost small" href="comfort.html">Open comfort log</a></div>
+<div class="card"><img src="images/consult.jpg" alt="Doctor talking with a parent"><h3>📍 Centre finder</h3><p class="muted">Vaccination centres across Bangladesh with days, hours and one-tap calling.</p><a class="btn ghost small" href="centres.html">Find a centre</a></div></div></section>
+<section><div class="grid2" style="align-items:center"><img src="images/family.jpg" alt="A family hugging their young daughter" style="width:100%;height:360px;object-fit:cover;border-radius:28px">
+<div><p class="eyebrow">Never lose the record</p><h2>The card, backed up forever</h2>
+<p class="lead">Cards get wet, torn and left behind when families move. VaxTrack Kids keeps every dose with its date, centre and batch number, ready to print or export whenever a school or health worker asks.</p>
+<p><a class="btn" href="dashboard.html">Your dashboard</a> <a class="btn ghost" href="library.html">Read the library</a></p></div></div></section>
+<section><p class="eyebrow">Loved across Bangladesh</p><h2>Parents who track with VaxTrack Kids</h2><div class="grid3">
+<div class="card"><img src="images/play.jpg" alt="Two little girls playing with blocks"><p>★★★★★</p><p>“The reminder came three days before the 14-week visit — exactly when I needed to arrange leave from work. We have not missed a single dose.”</p><p class="muted"><b>Sharmin A.</b> · Dhaka · mother of two</p></div>
+<div class="card"><img src="images/girl.jpg" alt="Little girl dancing in her room"><p>★★★★★</p><p>“Our EPI card was damaged in the rain. The printed VaxTrack record with batch numbers helped the centre rebuild everything in minutes.”</p><p class="muted"><b>Rakibul H.</b> · Narail · first-time father</p></div>
+<div class="card"><img src="images/reading.jpg" alt="Teacher reading to young children"><p>★★★★★</p><p>“I track both my children and my sister's baby. The comfort log means I finally remember which dose gave fever and what helped.”</p><p class="muted"><b>Farhana R.</b> · Chattogram · Family Plus member</p></div></div></section>
+<section><p class="eyebrow">From the vaccine library</p><h2>Understand every dose</h2><div class="grid3" id="learnPreview"></div>
+<p style="margin-top:16px"><a class="btn ghost" href="library.html">Browse all 14 articles →</a></p></section>
+<section><div class="card" style="text-align:center;padding:44px"><h2>Protection starts with one date of birth</h2>
+<p class="lead" style="margin:auto">Free forever for tracking. Family Plus adds smart reminders, shared family views and priority support from ৳199/month.</p>
+<p><a class="btn" href="signup.html">Create free account</a> <a class="btn ghost" href="pricing.html">See Family Plus</a></p></div></section>
+</div></main>
+<footer><div class="foot"><div><p class="logo" style="color:#fff">🛡️ VaxTrack <span>Kids</span></p>
+<p>A friendly child vaccination tracker for Bangladesh families — EPI schedule, reminders, growth charts and a record that never gets lost.</p>
+<form id="newsForm"><label for="newsEmail">Monthly parent letter</label><input id="newsEmail" type="email" placeholder="you@example.com"><button class="btn small amber" type="submit">Subscribe</button></form></div>
+<div><h3>Track</h3><a href="schedule.html">EPI schedule</a><a href="growth.html">Growth chart</a><a href="comfort.html">Comfort log</a><a href="dashboard.html">Dashboard</a></div>
+<div><h3>Learn</h3><a href="library.html">Vaccine library</a><a href="centres.html">Find a centre</a><a href="pricing.html">Family Plus</a><a href="faq.html">FAQ</a></div>
+<div><h3>Support</h3><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="signup.html">Create account</a><a href="forgot.html">Forgot password</a></div></div>
+<div style="text-align:center;padding:18px" class="muted">© 2026 VaxTrack Kids · Dhaka, Bangladesh · Always follow the dates on your child's EPI card and your health worker's advice. This tracker is not medical advice.</div></footer>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your dashboard — VaxTrack Kids</title><meta name="description" content="Your VaxTrack Kids dashboard: children, progress, reminders, orders, printable record and data controls.">
+<link rel="stylesheet" href="style.css"></head><body data-page="dashboard">
+<header><div class="nav"><a class="logo" href="index.html">🛡️ VaxTrack <span>Kids</span></a>
+<nav><a href="index.html" data-p="home">Home</a><a href="schedule.html" data-p="schedule">Schedule</a><a href="growth.html" data-p="growth">Growth</a><a href="comfort.html" data-p="comfort">Comfort</a><a href="library.html" data-p="library">Library</a><a href="centres.html" data-p="centres">Centres</a><a href="pricing.html" data-p="pricing">Pricing</a><a href="about.html" data-p="about">About</a></nav><button class="iconbtn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<a class="btn small" id="userBtn" href="login.html">Log in</a><button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap">
+<div id="dashHead"></div><div id="childBar"></div>
+<div class="grid2" style="align-items:start"><div class="card" id="dashSummary"></div>
+<div class="card"><h3>Your children</h3><div id="childrenList"></div>
+<p class="muted">Switch the child you are viewing, or add another from the bar above. Each child keeps their own schedule, growth and comfort history.</p></div></div>
+<div class="grid2" style="margin-top:20px;align-items:start">
+<div class="card"><h3>Reminders</h3>
+<label for="leadSel">Remind me before each visit</label>
+<select id="leadSel"><option value="1">1 day before</option><option value="3">3 days before</option><option value="7">7 days before</option><option value="14">14 days before</option></select>
+<label for="channelSel">Reminder channel</label>
+<select id="channelSel"><option>SMS + app</option><option>SMS only</option><option>App only</option><option>Email</option></select>
+<div id="remList"></div></div>
+<div class="card"><h3>Saved articles</h3><div id="savedList"></div>
+<h3 style="margin-top:22px">Orders &amp; plan</h3><div id="orderList"></div></div>
+<div class="card"><h3>Your family's data</h3><p class="muted">Print the vaccination record for school or the health worker, export everything as CSV, or delete it all. No dark patterns.</p>
+<p><button class="btn small" id="printRecord">Print record</button> <button class="btn ghost small" id="exportCsv">Export CSV</button></p>
+<p><button class="btn ghost small" id="logoutBtn">Log out</button> <button class="btn ghost small" id="deleteData" style="color:#b00020;border-color:#b00020">Delete all my data</button></p></div></div>
+<section><div class="card" id="recordBox"></div></section>
+</div></main>
+<footer><div class="foot"><div><p class="logo" style="color:#fff">🛡️ VaxTrack <span>Kids</span></p>
+<p>A friendly child vaccination tracker for Bangladesh families — EPI schedule, reminders, growth charts and a record that never gets lost.</p>
+<form id="newsForm"><label for="newsEmail">Monthly parent letter</label><input id="newsEmail" type="email" placeholder="you@example.com"><button class="btn small amber" type="submit">Subscribe</button></form></div>
+<div><h3>Track</h3><a href="schedule.html">EPI schedule</a><a href="growth.html">Growth chart</a><a href="comfort.html">Comfort log</a><a href="dashboard.html">Dashboard</a></div>
+<div><h3>Learn</h3><a href="library.html">Vaccine library</a><a href="centres.html">Find a centre</a><a href="pricing.html">Family Plus</a><a href="faq.html">FAQ</a></div>
+<div><h3>Support</h3><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="signup.html">Create account</a><a href="forgot.html">Forgot password</a></div></div>
+<div style="text-align:center;padding:18px" class="muted">© 2026 VaxTrack Kids · Dhaka, Bangladesh · Always follow the dates on your child's EPI card and your health worker's advice. This tracker is not medical advice.</div></footer>
+<script src="app.js"></script></body></html>
